@@ -1,0 +1,1080 @@
+{
+  "metadata": {
+    "semester": "Winter",
+    "year": "2026",
+    "generatedAt": "2026-12-01::12:44:46",
+    "totalInstructionalDays": 75,
+    "firstInstructionalDay": "2026-12-02",
+    "lastTheoryInstructionalDay": "2027-04-16",
+    "lastLabInstructionalDay": "2027-04-16"
+  },
+  "data": {
+    "2026-12": [
+      {
+        "date": "2026-12-01",
+        "dayOfWeek": 2,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2026-12-02",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": "First Instructional Day"
+      },
+      {
+        "date": "2026-12-03",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2026-12-04",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2026-12-05",
+        "dayOfWeek": 6,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2026-12-06",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2026-12-07",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2026-12-08",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2026-12-09",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2026-12-10",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2026-12-11",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2026-12-12",
+        "dayOfWeek": 6,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2026-12-13",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2026-12-14",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2026-12-15",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2026-12-16",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2026-12-17",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2026-12-18",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2026-12-19",
+        "dayOfWeek": 6,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2026-12-20",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-21",
+        "dayOfWeek": 1,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-22",
+        "dayOfWeek": 2,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-23",
+        "dayOfWeek": 3,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-24",
+        "dayOfWeek": 4,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-25",
+        "dayOfWeek": 5,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-26",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-27",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-28",
+        "dayOfWeek": 1,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-29",
+        "dayOfWeek": 2,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-30",
+        "dayOfWeek": 3,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2026-12-31",
+        "dayOfWeek": 4,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      }
+    ],
+    "2027-01": [
+      {
+        "date": "2027-01-01",
+        "dayOfWeek": 5,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2027-01-02",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2027-01-03",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Winter Vacation"
+      },
+      {
+        "date": "2027-01-04",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-01-05",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-01-06",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-01-07",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-01-08",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-01-09",
+        "dayOfWeek": 6,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-01-10",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-11",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-01-12",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-01-13",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-01-14",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-01-15",
+        "dayOfWeek": 5,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Pongal Holidays"
+      },
+      {
+        "date": "2027-01-16",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Pongal Holidays"
+      },
+      {
+        "date": "2027-01-17",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Pongal Holidays"
+      },
+      {
+        "date": "2027-01-18",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-01-19",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-01-20",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-01-21",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-01-22",
+        "dayOfWeek": 5,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Thai Poosam"
+      },
+      {
+        "date": "2027-01-23",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-24",
+        "dayOfWeek": 7,
+        "type": "CAT-1",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-25",
+        "dayOfWeek": 1,
+        "type": "CAT-1",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-26",
+        "dayOfWeek": 2,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Republic Day"
+      },
+      {
+        "date": "2027-01-27",
+        "dayOfWeek": 3,
+        "type": "CAT-1",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-28",
+        "dayOfWeek": 4,
+        "type": "CAT-1",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-29",
+        "dayOfWeek": 5,
+        "type": "CAT-1",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-30",
+        "dayOfWeek": 6,
+        "type": "CAT-1",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-01-31",
+        "dayOfWeek": 7,
+        "type": "CAT-1",
+        "dayOrder": 0,
+        "note": null
+      }
+    ],
+    "2027-02": [
+      {
+        "date": "2027-02-01",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-02-02",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-02-03",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-02-04",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-02-05",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-02-06",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-02-07",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-02-08",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-02-09",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-02-10",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-02-11",
+        "dayOfWeek": 4,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Riviera 2027"
+      },
+      {
+        "date": "2027-02-12",
+        "dayOfWeek": 5,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Riviera 2027"
+      },
+      {
+        "date": "2027-02-13",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Riviera 2027"
+      },
+      {
+        "date": "2027-02-14",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Riviera 2027"
+      },
+      {
+        "date": "2027-02-15",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-02-16",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-02-17",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-02-18",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-02-19",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-02-20",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-02-21",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-02-22",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-02-23",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-02-24",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-02-25",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-02-26",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-02-27",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-02-28",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      }
+    ],
+    "2027-03": [
+      {
+        "date": "2027-03-01",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-03-02",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-03-03",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-03-04",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-03-05",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-03-06",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-07",
+        "dayOfWeek": 7,
+        "type": "CAT-2",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-08",
+        "dayOfWeek": 1,
+        "type": "CAT-2",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-09",
+        "dayOfWeek": 2,
+        "type": "CAT-2",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-10",
+        "dayOfWeek": 3,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Ramzan"
+      },
+      {
+        "date": "2027-03-11",
+        "dayOfWeek": 4,
+        "type": "CAT-2",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-12",
+        "dayOfWeek": 5,
+        "type": "CAT-2",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-13",
+        "dayOfWeek": 6,
+        "type": "CAT-2",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-14",
+        "dayOfWeek": 7,
+        "type": "CAT-2",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-15",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-03-16",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-03-17",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-03-18",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-03-19",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-03-20",
+        "dayOfWeek": 6,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-03-21",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-22",
+        "dayOfWeek": 1,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Holi"
+      },
+      {
+        "date": "2027-03-23",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-03-24",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      },
+      {
+        "date": "2027-03-25",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-03-26",
+        "dayOfWeek": 5,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Good Friday"
+      },
+      {
+        "date": "2027-03-27",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-28",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-03-29",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-03-30",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-03-31",
+        "dayOfWeek": 3,
+        "type": "Instructional",
+        "dayOrder": 3,
+        "note": null
+      }
+    ],
+    "2027-04": [
+      {
+        "date": "2027-04-01",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-04-02",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-04-03",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-04",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-05",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-04-06",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-04-07",
+        "dayOfWeek": 3,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Telugu New Year’s Day"
+      },
+      {
+        "date": "2027-04-08",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-04-09",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-04-10",
+        "dayOfWeek": 6,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-11",
+        "dayOfWeek": 7,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-12",
+        "dayOfWeek": 1,
+        "type": "Instructional",
+        "dayOrder": 1,
+        "note": null
+      },
+      {
+        "date": "2027-04-13",
+        "dayOfWeek": 2,
+        "type": "Instructional",
+        "dayOrder": 2,
+        "note": null
+      },
+      {
+        "date": "2027-04-14",
+        "dayOfWeek": 3,
+        "type": "Holiday",
+        "dayOrder": 0,
+        "note": "Tamil New Year’s Day"
+      },
+      {
+        "date": "2027-04-15",
+        "dayOfWeek": 4,
+        "type": "Instructional",
+        "dayOrder": 4,
+        "note": null
+      },
+      {
+        "date": "2027-04-16",
+        "dayOfWeek": 5,
+        "type": "Instructional",
+        "dayOrder": 5,
+        "note": null
+      },
+      {
+        "date": "2027-04-17",
+        "dayOfWeek": 6,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-18",
+        "dayOfWeek": 7,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-19",
+        "dayOfWeek": 1,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-20",
+        "dayOfWeek": 2,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-21",
+        "dayOfWeek": 3,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-22",
+        "dayOfWeek": 4,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-23",
+        "dayOfWeek": 5,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-24",
+        "dayOfWeek": 6,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-25",
+        "dayOfWeek": 7,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-26",
+        "dayOfWeek": 1,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-27",
+        "dayOfWeek": 2,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-28",
+        "dayOfWeek": 3,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-29",
+        "dayOfWeek": 4,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      },
+      {
+        "date": "2027-04-30",
+        "dayOfWeek": 5,
+        "type": "FAT",
+        "dayOrder": 0,
+        "note": null
+      }
+    ]
+  }
+}
